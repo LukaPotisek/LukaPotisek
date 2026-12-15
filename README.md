@@ -1,7 +1,5 @@
 <div align="center">
 
-# Hi, I'm Luka 👋
-
 **Computing student · Python developer · Building practical software**
 
 I enjoy turning real-world problems into clear, reliable tools — from desktop applications to web projects.
