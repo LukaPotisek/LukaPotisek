@@ -23,7 +23,7 @@ I use AI coding tools a lot, but I'm also trying to understand the code and get 
 
 ### outside of coding
 
-I make music as **Cloudie**. I write and record drill, mix my own vocals in FL Studio, and I'm still learning how to make it sound the way I want.
+I make music I write and record, mix my own vocals in FL Studio, and I'm still learning how to make it sound the way I want.
 
 I'm serious about improving at both music and software. One's a creative thing I love doing; the other is what I'm trying to build a career around.
 
