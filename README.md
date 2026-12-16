@@ -29,7 +29,7 @@ I'm serious about improving at both music and software. One's a creative thing I
 
 ### work
 
-I'm open to **freelance projects, junior opportunities and collaborations** — especially websites, small business tools, desktop apps and automation.
+I'm open to **freelance projects, junior opportunities and collaborations** especially websites, small business tools, desktop apps and automation.
 
 If you've got a project that needs building, feel free to reach out.
 
